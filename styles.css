@@ -1,0 +1,52 @@
+body{
+    background-color: #eeeeee;
+}
+
+.contenedor{
+    width: 350px;
+    background-color: #b7c9f3;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 30px;
+    margin-left: 450px;
+}
+
+label{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+input{
+    width: 330px;
+    height: 25px;
+}
+
+select{
+    width: 335px;
+}
+
+textarea{
+    width: 330px;
+    height: 90px;
+}
+
+.checks input{
+    width: auto;
+    height: auto;
+    margin-left: 5px;
+}
+
+.privacidad{
+    width: auto;
+    height: auto;
+}
+
+a{
+    color: purple;
+}
+
+.autor{
+    background-color: yellow;
+    width: 120px;
+    margin-left: 220px;
+}
